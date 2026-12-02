@@ -29,12 +29,15 @@
 	.benefit-body {
 	    flex-direction: column;
 	    gap: 50px;
+	    align-items: center;
 	}
 		.benefit-img {
 		    background-size: 1200px;
 		    background-position: -500px -50px;
+		    flex: none;
 		    width: calc(100% - 30px);
 		    height: 300px;
+		    min-height: 0;
 		    margin-top: 100px;
 		}
 		.benefit-containt {
