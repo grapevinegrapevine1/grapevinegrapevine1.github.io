@@ -551,24 +551,29 @@ main {
 		display: flex;
 		flex-direction: row;
 		flex-wrap: nowrap;
-		align-items: flex-start;
+		align-items: stretch; /* 画像を右側の項目セクションと同じ高さに揃える */
 		justify-content: space-around;
-		gap: 80px;
+		gap: 20px; /* 中央余白を縮め、その分を画像の横幅に充てる */
 	}
 		.benefit-img {
 		    opacity: 0;
 		    background: url(../img/benefit.png);
-		    background-size: 1500px;
+		    background-size: auto 100%; /* 高さに合わせて画像を拡縮 */
 		    background-repeat: no-repeat;
 		    background-position: -500px 0px;
-		    width: 50%;
-		    height: 831px;
+		    flex: 1; /* 残りの横幅をすべて画像に使用 */
+		    min-height: 831px;
 		    border-radius: 20px;
+		    /* 右端20pxをフェードアウト */
+		    -webkit-mask-image: linear-gradient(to left, transparent 0, #000 20px);
+		    mask-image: linear-gradient(to left, transparent 0, #000 20px);
 		    transition: background-position 0.5s ease-out, opacity 0.5s ease;
 		}
 	
 	.benefit-grid {
 	    display: flex;
+	    flex: none;
+	    width: calc(52.35% + 196px); /* 従来(gap80px時)と同じ横幅を維持 */
 	    max-width: 1000px;
 	    flex-direction: column;
 	}

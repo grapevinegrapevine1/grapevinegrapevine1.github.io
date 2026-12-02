@@ -5,11 +5,16 @@
         flex-direction: column;
         gap: 50px;
     }
+    	.benefit-grid {
+    	    width: auto;
+    	}
 	    .benefit-img {
+	        flex: none;
 	        background-size: 1200px;
 	        background-position: -400px -50px;
 	        width: calc(100% - 30px);
 	        height: 300px;
+	        min-height: 0;
 	        margin: 0 auto;
 	        margin-top: 100px;
 	    }
