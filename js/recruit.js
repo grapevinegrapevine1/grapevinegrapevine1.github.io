@@ -30,6 +30,13 @@ $(document).ready(function() {
     
     benefitImgAnimation();
     
+    // 未経験者研修制度 詳細アコーディオン
+    $('.training-detail-toggle').on('click', function() {
+        const expanded = $(this).attr('aria-expanded') === 'true';
+        $(this).attr('aria-expanded', String(!expanded));
+        $('#' + $(this).attr('aria-controls')).toggleClass('open', !expanded);
+    });
+    
 	// エントリーフォームサブミット処理
 	postRecruitEntryForm();
 	

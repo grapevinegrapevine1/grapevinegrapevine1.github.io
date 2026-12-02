@@ -20,14 +20,14 @@
 	<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
 	<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
 	<script src="./js/common.js"></script>
-	<script src="./js/recruit.js"></script>
+	<script src="./js/recruit.js?v=20261202"></script>
 	<script src="./js/salary-simulator.js?v=20261026"></script>
 	
 	<!-- CSS -->
 	<link rel="stylesheet" href="./css/common.css?v=20261021">
 	<link rel="stylesheet" href="./css/common_sp.css?v=20261021">
-	<link rel="stylesheet" href="./css/recruit.css?v=20261202">
-	<link rel="stylesheet" href="./css/recruit_sp.css?v=20261202">
+	<link rel="stylesheet" href="./css/recruit.css?v=20261202b">
+	<link rel="stylesheet" href="./css/recruit_sp.css?v=20261202b">
 	<link rel="stylesheet" href="./css/salary-simulator.css?v=20261023">
 	
 	<!-- FONT - RUBIK -->
@@ -330,7 +330,66 @@
 					            <div class="benefit-item-inner">
 					                <h3 class="benefit-title">未経験者研修制度</h3>
 					                <p class="benefit-subtitle">Training Program for Beginners</p>
-					                <p class="benefit-description">WEBページの開発から処理の開発、データベースまで、システム開発に必要な技術を即戦力レベルまで習得できる研修制度です。経験10年以上の講師が常に伴走し、個々の習熟度に応じて研修期間(2〜3ヶ月)を柔軟に調整します。研修中給与は25万円、未経験者育成実績は150名です。</p>
+					                <p class="benefit-description">WEBページの開発から処理の開発、データベースまで、システム開発に必要な技術を即戦力レベルまで習得できる研修制度です。</p>
+					                <button type="button" class="training-detail-toggle" aria-expanded="false" aria-controls="training-detail">詳細<span class="training-detail-icon">▼</span></button>
+					                <div class="training-detail" id="training-detail">
+					                	<div class="training-detail-inner">
+					                		<!-- 数字 -->
+					                		<ul class="training-stats">
+					                			<li class="training-stat">
+					                				<p class="training-stat-label">未経験者育成実績</p>
+					                				<p class="training-stat-value">150<span>名</span></p>
+					                			</li>
+					                			<li class="training-stat">
+					                				<p class="training-stat-label">研修期間</p>
+					                				<p class="training-stat-value">2〜3<span>ヶ月</span></p>
+					                				<p class="training-stat-note">個々の習熟度に応じ柔軟に期間を調整</p>
+					                			</li>
+					                			<li class="training-stat">
+					                				<p class="training-stat-label">研修中給与</p>
+					                				<p class="training-stat-value">25<span>万円</span></p>
+					                			</li>
+					                		</ul>
+					                		<!-- 講師 -->
+					                		<div class="training-mentor">
+					                			<p class="training-mentor-title">講師が常に伴走</p>
+					                			<p class="training-mentor-text">経験10年以上の講師から、いつでも密にサポートを受けながら学習することができます</p>
+					                		</div>
+					                		<!-- 研修項目 -->
+					                		<p class="training-course-heading">研修項目</p>
+					                		<div class="training-course training-course-web">
+					                			<p class="training-course-title">WEBページの開発</p>
+					                			<ul class="training-course-tags">
+					                				<li>HTML</li><li>CSS</li><li>JavaScript</li>
+					                			</ul>
+					                		</div>
+					                		<div class="training-course training-course-server">
+					                			<p class="training-course-title">サーバーサイドの開発</p>
+					                			<ul class="training-course-tags">
+					                				<li>Java</li><li>Spring Boot</li><li>データベース/SQL</li>
+					                			</ul>
+					                		</div>
+					                		<div class="training-course training-course-skillup">
+					                			<p class="training-course-title">さらにスキルアップできる研修</p>
+					                			<ul class="training-course-tags">
+					                				<li>React.js</li><li>Vue.js</li><li>Node.js</li>
+					                				<li>Python</li><li>PHP</li><li>Ruby</li>
+					                				<li>詳細設計研修</li><li>基本設計研修</li><li>試験工程研修</li>
+					                			</ul>
+					                			<p class="training-course-note">など、研修卒業後も受講できる20種類以上の研修カリキュラム</p>
+					                		</div>
+					                		<!-- 当社の研修 -->
+					                		<div class="training-compare">
+					                			<p class="training-compare-lead">入社してみたら…</p>
+					                			<ul class="training-compare-list">
+					                				<li>「OJT研修だった」</li>
+					                				<li>「資格学習だった」</li>
+					                				<li>「システム開発ができる研修ではなかった」</li>
+					                			</ul>
+					                			<p class="training-compare-conclusion">当社の研修は、実際にシステムを作れるようになる研修です。</p>
+					                		</div>
+					                	</div>
+					                </div>
 					            </div>
 					        </div>
 

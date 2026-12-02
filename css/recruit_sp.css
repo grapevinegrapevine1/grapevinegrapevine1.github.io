@@ -121,3 +121,52 @@
         height: 60px;
     }
 }
+
+/* 未経験者研修制度 詳細アコーディオン(スマホ) */
+@media (max-width: 600px) {
+	.training-stats {
+	    gap: 6px;
+	}
+		.training-stat {
+		    padding: 10px 4px;
+		}
+		.training-stat-label {
+		    font-size: 11px;
+		}
+		.training-stat-value {
+		    font-size: 22px;
+		}
+		.training-stat-note {
+		    font-size: 10px;
+		}
+	.training-mentor-title {
+	    font-size: 16px;
+	}
+	.training-course-title {
+	    font-size: 14px;
+	}
+	.training-course-tags {
+	    gap: 6px;
+	}
+		.training-course-tags li {
+		    font-size: 12px;
+		}
+	.training-compare {
+	    padding: 12px 14px;
+	}
+		.training-compare-list {
+		    padding-left: 0 !important;
+		}
+		.training-compare-list li,
+		.training-compare-lead,
+		.training-compare-conclusion {
+		    font-size: 13px;
+		}
+}
+@media (max-width: 400px) {
+	.training-course-tags li {
+	    padding: 6px 2px;
+	    font-size: 11px;
+	    letter-spacing: -0.02em;
+	}
+}
