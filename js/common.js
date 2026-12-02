@@ -182,3 +182,24 @@ function showMessage(message, type) {
         messageTxt.text("").removeClass(type);
     }, 5000);
 }
+
+// 制度/福利厚生の画像の高さを、アコーディオンが閉じた状態の項目セクションの高さに固定する
+// (アコーディオンを開いて項目セクションが伸びても、画像は伸ばさずズームさせない)
+function lockBenefitImgHeight(contentSelector, isAnyOpen) {
+    const $img = $('.benefit-img');
+    const pcQuery = window.matchMedia('(min-width: 1001px)');
+
+    function update() {
+        if (!pcQuery.matches) {
+            // スマホ/タブレットはCSSの高さ指定に任せる
+            $img.css('height', '');
+            return;
+        }
+        // アコーディオンが開いている間は測り直さない(閉じた状態の高さを維持)
+        if (isAnyOpen()) return;
+        $img.css('height', $(contentSelector).outerHeight() + 'px');
+    }
+
+    update();
+    $(window).on('load resize', update);
+}

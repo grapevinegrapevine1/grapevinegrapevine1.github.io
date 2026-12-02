@@ -29,6 +29,9 @@ $(document).ready(function() {
     addScrollAnimation($('.entry-section'), "fade-in", false);
     
     benefitImgAnimation();
+    lockBenefitImgHeight('.benefit-grid', function() {
+        return $('.training-detail.open').length > 0;
+    });
     
     // 未経験者研修制度 詳細アコーディオン
     $('.training-detail-toggle').on('click', function() {

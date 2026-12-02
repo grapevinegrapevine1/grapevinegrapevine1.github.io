@@ -93,6 +93,7 @@ main{
 			    background-repeat: no-repeat;
 			    background-position: -500px 0px;
 			    flex: 1; /* 残りの横幅をすべて画像に使用 */
+			    align-self: flex-start; /* 高さはJSで閉じた状態の項目セクションに合わせて固定 */
 			    min-height: 1000px;
 			    border-radius: 20px;
 			    /* 右端20pxをフェードアウト */

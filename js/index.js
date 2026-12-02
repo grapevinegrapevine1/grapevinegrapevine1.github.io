@@ -8,6 +8,9 @@ $(document).ready(function() {
 	addScrollAnimation($('.benefits-card-list'), "fade-in-long", false);
 	
 	accordionBenefit();
+	lockBenefitImgHeight('.benefit-containt', function() {
+		return $('.benefit-card-item.accordion-active').length > 0;
+	});
 });
 
 // 制度のアコーディオン機能
