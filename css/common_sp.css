@@ -28,6 +28,10 @@
 
 
 @media (max-width: 480px) {
+	/* ナビの間隔(%指定)が狭い画面で右側に見切れるため、固定値に縮小 */
+	.nav {
+	    gap: clamp(6px, 2.5vw, 14px);
+	}
 	.header .entry-button-container{
 		position: fixed;
 	    z-index: 999;
@@ -65,4 +69,9 @@
     .footer-nav-container {
         width: 100%;
     }
+}
+@media (max-width: 360px) {
+	.nav-item {
+	    font-size: 9px;
+	}
 }
